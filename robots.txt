@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://cheongdam-shirts-zone.xyz/sitemap.xml
-Sitemap: https://cheongdam-shirts-zone.xyz/sitemap-pages.xml
 Sitemap: https://cheongdam-shirts-zone.xyz/sitemap-index.xml
+
+Sitemap: https://cheongdam-shirts-zone.xyz/sitemap-pages.xml
